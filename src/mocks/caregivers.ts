@@ -1,0 +1,87 @@
+
+export const caregivers = [
+  {
+    id: '1',
+    name: 'Sarah Johnson',
+    experience: '5 years experience',
+    rating: 4.9,
+    reviews: 127,
+    specialties: ['Elderly Care', 'Medication Management', 'Mobility Assistance'],
+    bio: 'Compassionate caregiver with extensive experience in elderly care and chronic condition management. Certified in CPR and first aid.',
+    verified: true,
+    available: true,
+    hourlyRate: 25,
+    location: 'Downtown Area',
+    image: 'https://readdy.ai/api/search-image?query=Professional%20female%20caregiver%20in%20medical%20scrubs%2C%20warm%20smile%2C%20healthcare%20professional%20portrait%2C%20clean%20medical%20background%2C%20soft%20lighting%2C%20professional%20headshot%20photography&width=300&height=300&seq=caregiver1&orientation=squarish'
+  },
+  {
+    id: '2',
+    name: 'Michael Chen',
+    experience: '8 years experience',
+    rating: 4.8,
+    reviews: 203,
+    specialties: ['Physical Therapy', 'Post-Surgery Care', 'Rehabilitation'],
+    bio: 'Licensed physical therapist specializing in post-operative care and rehabilitation. Dedicated to helping patients regain independence.',
+    verified: true,
+    available: true,
+    hourlyRate: 35,
+    location: 'Medical District',
+    image: 'https://readdy.ai/api/search-image?query=Professional%20male%20caregiver%20in%20medical%20uniform%2C%20confident%20expression%2C%20healthcare%20worker%20portrait%2C%20hospital%20background%2C%20professional%20lighting%2C%20medical%20photography&width=300&height=300&seq=caregiver2&orientation=squarish'
+  },
+  {
+    id: '3',
+    name: 'Emily Rodriguez',
+    experience: '3 years experience',
+    rating: 4.7,
+    reviews: 89,
+    specialties: ['Companionship', 'Light Housekeeping', 'Meal Preparation'],
+    bio: 'Caring companion who provides emotional support and assistance with daily activities. Fluent in English and Spanish.',
+    verified: true,
+    available: false,
+    hourlyRate: 20,
+    location: 'Suburban Area',
+    image: 'https://readdy.ai/api/search-image?query=Friendly%20female%20caregiver%20in%20casual%20medical%20attire%2C%20caring%20expression%2C%20healthcare%20assistant%20portrait%2C%20home%20care%20setting%2C%20natural%20lighting%2C%20professional%20photography&width=300&height=300&seq=caregiver3&orientation=squarish'
+  },
+  {
+    id: '4',
+    name: 'David Thompson',
+    experience: '6 years experience',
+    rating: 4.9,
+    reviews: 156,
+    specialties: ['Dementia Care', 'Alzheimer Support', 'Memory Care'],
+    bio: 'Specialized in memory care with advanced training in dementia and Alzheimer care. Patient and understanding approach.',
+    verified: true,
+    available: true,
+    hourlyRate: 30,
+    location: 'Northside',
+    image: 'https://readdy.ai/api/search-image?query=Experienced%20male%20caregiver%20in%20professional%20medical%20clothing%2C%20gentle%20expression%2C%20senior%20care%20specialist%20portrait%2C%20care%20facility%20background%2C%20warm%20lighting%2C%20healthcare%20photography&width=300&height=300&seq=caregiver4&orientation=squarish'
+  },
+  {
+    id: '5',
+    name: 'Lisa Park',
+    experience: '4 years experience',
+    rating: 4.6,
+    reviews: 94,
+    specialties: ['Pediatric Care', 'Special Needs', 'Developmental Support'],
+    bio: 'Pediatric care specialist with experience in special needs children. Certified in pediatric first aid and developmental therapy.',
+    verified: true,
+    available: true,
+    hourlyRate: 28,
+    location: 'Family District',
+    image: 'https://readdy.ai/api/search-image?query=Young%20female%20caregiver%20in%20colorful%20medical%20scrubs%2C%20cheerful%20smile%2C%20pediatric%20care%20specialist%20portrait%2C%20children%20hospital%20background%2C%20bright%20lighting%2C%20healthcare%20photography&width=300&height=300&seq=caregiver5&orientation=squarish'
+  },
+  {
+    id: '6',
+    name: 'Robert Wilson',
+    experience: '7 years experience',
+    rating: 4.8,
+    reviews: 178,
+    specialties: ['Chronic Disease Management', 'Diabetes Care', 'Heart Condition Support'],
+    bio: 'Experienced in managing chronic conditions with focus on diabetes and cardiovascular health. Certified diabetes educator.',
+    verified: true,
+    available: true,
+    hourlyRate: 32,
+    location: 'Central Area',
+    image: 'https://readdy.ai/api/search-image?query=Professional%20male%20caregiver%20in%20medical%20uniform%2C%20experienced%20appearance%2C%20chronic%20care%20specialist%20portrait%2C%20medical%20clinic%20background%2C%20professional%20lighting%2C%20healthcare%20photography&width=300&height=300&seq=caregiver6&orientation=squarish'
+  }
+];
